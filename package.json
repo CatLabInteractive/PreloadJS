@@ -1,10 +1,13 @@
 {
-  "name": "preloadjs",
+  "name": "@catlab/preloadjs",
   "npmName": "preloadjs",
   "version": "1.0.1",
-  "description": "PreloadJS makes it easy to preload your assets: images, sounds, JavaScript, fonts, JSON, and text data",
+  "description": "CatLab fork. PreloadJS makes it easy to preload your assets: images, sounds, JavaScript, fonts, JSON, and text data",
   "main": "lib/preloadjs.js",
   "jsdelivr": "lib/preloadjs.min.js",
+  "files": [
+    "lib"
+  ],
   "directories": {
     "doc": "docs",
     "example": "examples",
@@ -21,7 +24,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/CreateJS/PreloadJS.git"
+    "url": "git+https://github.com/CatLabInteractive/PreloadJS.git"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "keywords": [
     "createjs",
